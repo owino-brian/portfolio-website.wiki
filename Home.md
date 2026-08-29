@@ -159,7 +159,7 @@ brianowino47@gmail.com
 
 ### GitHub
 
-https://github.com/Jones273
+https://github.com/owino-brian
 
 ### Google Scholar
 
@@ -169,10 +169,8 @@ https://scholar.google.com/citations?hl=en&user=DVx7VjIAAAAJ
 
 +254 715 721 643
 
-### WhatsApp (United Kingdom)
-
-+44 7476 633563
-
+### LinkedIn
+https://www.linkedin.com/in/owinobrian
 ---
 
 ## Research Access Requests
