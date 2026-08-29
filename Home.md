@@ -167,9 +167,10 @@ https://scholar.google.com/citations?hl=en&user=DVx7VjIAAAAJ
 
 ### WhatsApp (Kenya)
 
-+254 715 721 643
+https://wa.me+254 715 721 643
 
 ### LinkedIn
+
 https://www.linkedin.com/in/owinobrian
 ---
 
